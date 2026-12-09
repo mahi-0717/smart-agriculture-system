@@ -39,7 +39,6 @@ NEXUSAG provides a centralized platform for viewing agricultural data, managing 
 - React Router
 - Lucide React
 
-Architecture : 
 ## System Architecture
 
 NEXUSAG follows a frontend-based architecture built using React and TypeScript. The application is organized into functional pages, with centralized state management to handle application data and user interactions.
